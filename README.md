@@ -1,3 +1,7 @@
+# ARCHIVED
+
+This repository is in archival status because it has been made obsolete by features added to idp-id-broker.
+
 # email-service-php-client
 PHP client to interact with our [Email Service](https://github.com/silinternational/email-service)'s API.
 
